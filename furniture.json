@@ -1,0 +1,32 @@
+{
+  "furniture": [
+    {
+      "id": 1,
+      "name": "Современный диван",
+      "category": "диваны",
+      "image_url": "https://santprice.ru/foto/1269/253763-1.jpeg",
+      "description": "Серый современный диван"
+    },
+    {
+      "id": 2,
+      "name": "Офисное кресло",
+      "category": "кресла",
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/3699263/img_id6917457594567671797.jpeg/orig",
+      "description": "Офисное кресло"
+    },
+    {
+      "id": 3,
+      "name": "Деревянный стол",
+      "category": "столы",
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/12624676/2a00000190f3950696c3d601501a2050a275/orig",
+      "description": "Дубовый стол"
+    },
+    {
+      "id": 4,
+      "name": "Компютер",
+      "category": "ноутбуки",
+      "image_url": "https://avatars.mds.yandex.net/get-mpic/12641020/2a00000191087f855c96532818e23d14d6ac/orig",
+      "description": "Ноутбук"
+    }
+  ]
+}
